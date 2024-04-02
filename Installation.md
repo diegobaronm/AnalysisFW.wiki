@@ -7,10 +7,19 @@ We will split our installation in two steps:
 ## Pre-requirements
 ### Linux
 1. Install ROOT using the [conda package manager](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html).
-`conda config --set channel_priority strict`
-`conda create -c conda-forge --name <my-environment> root`
-`conda activate <my-environment>`
-
+```
+conda config --set channel_priority strict
+conda create -c conda-forge --name <my-environment> root
+conda activate <my-environment>
+```
+2. Install CMake
+```
+conda install cmake
+```
+3.
+```
+conda install boost
+```
 
 
 
