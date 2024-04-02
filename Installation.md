@@ -49,7 +49,7 @@ We will follow two steps:
 1. Clone the AnalysisFW repository.
 2. Compile AnalysisFW.
 
-These two steps are OS agnostic, since all the required packages are already installed.
+These two steps are OS agnostic since all the required packages are already installed.
 
 1. Clone the repository.
 ```
