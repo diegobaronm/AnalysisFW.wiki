@@ -6,6 +6,8 @@ We will split our installation in two steps:
 
 ## Pre-requirements
 ### Linux
+For linux we recommend the CONDA package manager. To install it please follow the miniconda instructions [here](https://docs.anaconda.com/free/miniconda/). Once installed we can use CONDA to install the remaining packages.
+
 1. Install ROOT using the [conda package manager](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html).
 ```
 conda config --set channel_priority strict
