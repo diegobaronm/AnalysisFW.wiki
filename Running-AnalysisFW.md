@@ -55,3 +55,11 @@ Since we ran in DEBUG mode the output shows quite a lot of information:
 
 Since we did not pass any specific path through the `--outputDir` option, AnalysisFW stores the outputs under the default path:
 `AnalysisFW/Results/<treeName>/`, in our case `AnalysisFW/Results/NOMINAL/`
+
+# Inspecting the first output
+We like to use VSCode to steer the AnalysisFW project. You can download this text editor [here](https://code.visualstudio.com).
+After opening the AnalysisFW project you will be able to see the output root file `data_2018_0NOMINAL.root` under the results directory:
+![image](https://github.com/diegobaronm/AnalysisFW/assets/18429052/c84847b2-8ebe-4bb9-aae5-532ef8031b63)
+To explore the output file one can install the [VSCode ROOT extension](https://github.com/albertopdrf/root-file-viewer). After doing so, if we click on the file we will see some histograms and two TTrees inside the output file. One can click on some of the histograms to preview them.
+![image](https://github.com/diegobaronm/AnalysisFW/assets/18429052/0ba6c19b-b40f-49d1-bdff-3469c5977af3)
+
