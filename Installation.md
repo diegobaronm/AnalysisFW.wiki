@@ -63,3 +63,5 @@ cmake -S . -B build -DCMAKE_INSTALL_PREFIX=install
 cmake --build build --target install
 ```
 
+Well done, you are ready to run AnalysisFW.
+
