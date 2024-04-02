@@ -18,7 +18,7 @@ conda activate <my-environment>
 ```
 conda install cmake
 ```
-3.
+3. Install Boost::Python3
 ```
 conda install boost
 ```
@@ -27,5 +27,19 @@ This installs all the packages under the name <my-environment> that you picked i
 ```
 conda activate <my-environment>
 ```
+
 ### MacOS
-We recommend the home-brew package manager to install the required packages.
+We recommend the [homebrew ](https://brew.sh) package manager to install the required packages. To install it please follow the one-liner instruction in their webpage.
+
+1. Install ROOT
+```
+brew install root
+```
+2. Install CMake
+```
+brew install cmake
+```
+3. Install Boost::Python3
+```
+brew install boost-python3
+```
