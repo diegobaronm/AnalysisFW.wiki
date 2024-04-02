@@ -35,3 +35,23 @@ For instance, if one needs to run over all the MC samples, just producing histog
 python3 RunAnalysis.py --samples MC --jobType h --treeName NOMINAL --j 10 --outputDir /our-fav-path/AnaFWOutputs/
 ```
 
+# First Job
+Let's run over a single sample to test the framework and see what the output looks like. Assuming we are at the top directory level of AnalysisFW we do:
+```
+cd RunAnalysis # This is the folder where the main script is located.
+python3 RunAnalysis.py --singleSample data_2018_0 --verbosity DEBUG --treeName NOMINAL --jobType hnr --j 10 
+```
+
+We should get the following output:
+![image](https://github.com/diegobaronm/AnalysisFW/assets/18429052/dc65d8b6-8507-42af-9863-63a070737771)
+
+Since we ran in DEBUG mode the output shows quite a lot of information:
+* The first message tells us that when running in DEBUG mode the framework only runs in single core.
+* It confirms that by passing the argument `--jobType hnr` we produce histograms, ntuples and use the re-weighting.
+* The output shows us the location of the `.root` input file and the weights used by the MVA algorithm defined inside AnalysisFW.
+* Since this is a Data sample we get a normalisation weight of one.
+* AnalysisFW reports how many events are read and how long did it took to run. Two numbers are shown here... more about that later.
+* Finally it confirms that the analysis was finalised without problems.
+
+Since we did not pass any specific path through the `--outputDir` option, AnalysisFW stores the outputs under the default path:
+`AnalysisFW/Results/<treeName>/`, in our case `AnalysisFW/Results/NOMINAL/`
