@@ -51,5 +51,15 @@ We will follow two steps:
 
 These two steps are OS agnostic, since all the required packages are already installed.
 
-1
+1. Clone the repository.
+```
+git clone https://github.com/diegobaronm/AnalysisFW.git
+cd AnalysisFW
+```
+
+2. Compile the project.
+```
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=install
+cmake --build build --target install
+```
 
