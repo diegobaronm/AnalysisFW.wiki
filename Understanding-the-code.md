@@ -14,7 +14,7 @@ Let's first list the directories that are **not meant to be modified.**
 * build - this is where the C++ code is compiled.
 * install - this is where the C++ code is installed.
 * python - this is where the 1.5 layer is stored.
-* RunAnalysis - this are the Python3 scripts needed to run AnalysisFW.
+* RunAnalysis - these are the Python3 scripts needed to run AnalysisFW.
 
 Now the directories that contain files that are user configurable:
 * include/src - This is where the C++ code making layer 1.0 is located.
@@ -27,6 +27,10 @@ We will list the files that are user-configurable and what functionalities are i
 * `CLopp.cpp` Is where the weight of the events can be modified by applying experimental scale factors of re-weightings. 
 * `Analysis.cpp` Contains the functions that define the selection cuts, fill the histograms, and fill the output TTrees with events.
 * `OutputTree.h` and `OutputTree.cpp` This is where the TTrees appended to the output files are defined.
+* `Tools.cpp` This file contains functions that serve as tools in other parts of the framework and avoid code repetition.
+* `ReweightingTools.h` contains code to define the re-weighting of samples.
+* `DeclareHistograms.h` The observables (ROOT histograms) are defined here.
+* `HistogramContainer.h` and `HistogramContainer.cpp` This code defines a container class that stores a group of histograms. The histograms can be defined in such a way that they are stored after each cut. Additionally, in the case that the observable is used as a cut, it not only stores the cut-flow but also a histogram that contains all the events that pass the other selection cuts without any requirements on the observable. 
 
 
 
