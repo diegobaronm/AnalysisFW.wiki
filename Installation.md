@@ -8,7 +8,7 @@ We will split our installation in two steps:
 ### Linux
 For linux we recommend the CONDA package manager. To install it please follow the miniconda instructions [here](https://docs.anaconda.com/free/miniconda/). Once installed we can use CONDA to install the remaining packages.
 
-1. Install ROOT using the [conda package manager](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html).
+1. Install ROOT.
 ```
 conda config --set channel_priority strict
 conda create -c conda-forge --name <my-environment> root
@@ -23,7 +23,9 @@ conda install cmake
 conda install boost
 ```
 
-
-
+This installs all the packages under the name <my-environment> that you picked in the first step. Every time you want to work with AnalysisFW you have to first load this environment by doing:
+```
+conda activate <my-environment>
+```
 ### MacOS
 We recommend the home-brew package manager to install the required packages.
