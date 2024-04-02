@@ -5,7 +5,7 @@ This framework allows you to run a particle physics analysis. The input datasets
 The code can:
 * Produce histograms of physics observables.
 * Produce a subset of ntuples.
-* Run user configurable MVA inference.
+* Run user-configurable MVA inference.
 * Apply a user-configurable re-weighting to the events.
 
 The following packages are required to run the framework:
