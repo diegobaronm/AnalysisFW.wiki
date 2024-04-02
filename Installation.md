@@ -29,7 +29,7 @@ conda activate <my-environment>
 ```
 
 ### MacOS
-We recommend the [homebrew ](https://brew.sh) package manager to install the required packages. To install it please follow the one-liner instruction in their webpage.
+We recommend the [homebrew ](https://brew.sh) package manager to install the required packages. To install home-brew please follow the one-liner instruction in their webpage.
 
 1. Install ROOT
 ```
@@ -43,3 +43,13 @@ brew install cmake
 ```
 brew install boost-python3
 ```
+
+## AnalysisFW compilation
+We will follow two steps:
+1. Clone the AnalysisFW repository.
+2. Compile AnalysisFW.
+
+These two steps are OS agnostic, since all the required packages are already installed.
+
+1
+
