@@ -7,8 +7,8 @@ python3 RunAnalysis.py --help
 ```
 the following description menu will appear
 ```
-usage: RunAnalysis.py [-h] [--samples {MC,Data,All} | --singleSample SINGLESAMPLE]
-                      [--verbose {INFO,DEBUG}] [--treeName TREENAME] [--jobType {h,n,hn,hr,hnr}]
+usage: RunAnalysis.py [-h] [--samples {MC,Data,All} | --singleSample SINGLESAMPLE | --inputFile INPUTFILE]
+                      [--verbosity {INFO,DEBUG}] [--treeName TREENAME] [--jobType {h,n,hn,hr,hnr}]
                       [--outputDir OUTPUTDIR] [--j J]
 
 options:
@@ -17,7 +17,9 @@ options:
                         Group of samples to run over.
   --singleSample SINGLESAMPLE
                         Run over a single sample.
-  --verbose {INFO,DEBUG}
+  --inputFile INPUTFILE
+                        Input txt file with a list of samples to run over.
+  --verbosity {INFO,DEBUG}
                         Verbosity level.
   --treeName TREENAME   Name of the tree to run over.
   --jobType {h,n,hn,hr,hnr}
