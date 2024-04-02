@@ -31,7 +31,7 @@ We will list the files that are user-configurable and what functionalities are i
 * `ReweightingTools.h` contains code to define the re-weighting of samples.
 * `DeclareHistograms.h` The observables (ROOT histograms) are defined here.
 * `HistogramContainer.h` and `HistogramContainer.cpp` This code defines a container class that stores a group of histograms. The histograms can be defined in such a way that they are stored after each cut. Additionally, in the case that the observable is used as a cut, it not only stores the cut-flow but also a histogram that contains all the events that pass the other selection cuts without any requirements on the observable. 
-
+* `VBFBDT.h` is a class that defines the interface with a multi-variate analysis (MVA) technique, in this case a BDT defined in the ROOT::TMVA library. The MVA uses observables defined in the code to perform inference from a pre-trained model.
 
 
 
