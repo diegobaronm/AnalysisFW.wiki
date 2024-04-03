@@ -10,6 +10,16 @@ In this tutorial we will:
 
 ## 1. Understand base AnalysisFW
 
+All AnalysisFW heavy lifting takes place inside `CLoop.cpp` where the `Loop` [method](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/src/CLoop.cpp#L9) is defined. Is in here where after some initial configuration steps the code loops event by event. And also where the job type is defined: just creating histograms, just create ntuples or both.
+<img width="583" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/5a41831f-2198-461d-9f58-a6b468a4a1e9">
+
+The following block of code calculates a user-defined re-weighting depending on:
+* A kinematic region criterion. In this case the centrality of the di-lepton system defined in the `z_centrality variable`.
+* The type of MC sample. In the example code the re-weighting depends on the MC sample generator (SHERPA,MADGRAPH,POWHEG+PYTHIA).
+
+<img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/29e5115c-bdd9-42e5-8c03-cde57800ff00">
+
+
 ## 2. Define a new observable
 
 ## 3. Define a new function/tool
