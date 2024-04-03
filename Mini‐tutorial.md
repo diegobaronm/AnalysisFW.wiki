@@ -130,6 +130,22 @@ and finally, we define a new variable inside the `Fill` function using our previ
 
 ## 4. Define a new selection cut
 
+Since we now have our variable of interest `metProjecClosestLep`, we can use it to define a selection cut.
+
+First, we need to add one more element to the cuts vector. Then, we define the appropriate selection cut and make it change the last element in the `cuts` vector when the event passes the selection.
+
+<img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/13dfc1b1-0774-4240-85e5-6a852206b59e">
+
+Let's now fill our `metProjecClosestLepContainer` with the variable of interest.
+
+<img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/e6df5d75-4325-4d10-bbae-928eeb19f11c">
+
+Wait! One more thing... since we have added a new cut we need to go to `DeclareHistograms.h` and add the cut string `metproj` to the `cutNames` vector.
+
+<img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/82f24d86-ca95-40ce-89a9-4bd277a73086">
+
+
+
 ## 5. Add a new variable to the output TTree
 
 # Extra: add a re-weighting function
