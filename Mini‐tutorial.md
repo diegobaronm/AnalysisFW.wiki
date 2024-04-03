@@ -20,6 +20,10 @@ The following block of code calculates a user-defined re-weighting depending on:
 
 <img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/29e5115c-bdd9-42e5-8c03-cde57800ff00">
 
+After this, when the `eventWeight` is finally calculated, AnalysisFW fills the observables and the TTrees --- depending on which type of job we are running.
+
+<img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/765ed235-5224-40bb-9169-8d13c71a439f">
+
 
 ## 2. Define a new observable
 
