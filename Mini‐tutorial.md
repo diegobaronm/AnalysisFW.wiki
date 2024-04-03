@@ -8,12 +8,12 @@ In this tutorial we will:
 4. Define a new selection cut using the new observable.
 5. Add this observable to the list of stored variables when running ntuples.
 
-## 1. Define a new observable
+## 2. Define a new observable
 
-## 2. Define a new function/tool
+## 3. Define a new function/tool
 
-## 3. Define a new selection cut
+## 4. Define a new selection cut
 
-## 4. Add a new variable to the output TTree
+## 5. Add a new variable to the output TTree
 
 # Extra: add a re-weighting function
