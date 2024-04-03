@@ -144,7 +144,7 @@ Wait! One more thing... since we have added a new cut we need to go to `DeclareH
 
 <img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/82f24d86-ca95-40ce-89a9-4bd277a73086">
 
-
+Congrats! We added a new selection cut to AnalysisFW!
 
 ## 5. Add a new variable to the output TTree
 
