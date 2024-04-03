@@ -3,9 +3,9 @@ Before we can start modifying the code to run our analysis, we need to understan
 
 ## Two layers: Python3 and C++
 AnalysisFW was build with two layers:
-1.0 C++ core code where the user defines the analysis.
-1.5 A connection layer where the C++ code is exposed to Python3. If you are curious enough... this is where the BOOST::Python library is used. The framework compilation generates a shared library that python can import. We can use the C++ classes from python as Python3 objects.
-2.0 A Python3 layer that is used to run the code by managing inputs and outputs.
+* 1.0 C++ core code where the user defines the analysis.
+* 1.5 A connection layer where the C++ code is exposed to Python3. If you are curious enough... this is where the BOOST::Python library is used. The framework compilation generates a shared library that python can import. We can use the C++ classes from python as Python3 objects.
+* 2.0 A Python3 layer that is used to run the code by managing inputs and outputs.
 
 The user is meant to interact with and change **just the first layer.** The second layer is used when running `python3 RunAnalysis.py` and is not meant to be modified.
 
