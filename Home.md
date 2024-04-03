@@ -2,7 +2,7 @@
 
 AnalysisFW allows you to run a particle physics analysis. The input datasets must be stored in a ROOT TTree.
 
-The code can:
+AnalysisFW can:
 * Produce histograms of physics observables.
 * Produce a subset of ntuples.
 * Run user-configurable MVA inference.
