@@ -74,6 +74,14 @@ ljet0_pt_basic_dphi_ptl_tpt_j1pt
 ljet0_pt_basic_dphi_ptl_tpt_j1pt_mjj
 ljet0_pt_basic_dphi_ptl_tpt_j1pt_mjj_mtl
 
+ljet1_pt_basic             # THE jet_1_pt OBSERVABLE AT THE "BASIC" SELECTION LEVEL
+ljet1_pt_basic_dphi        # THE jet_1_pt OBSERVABLE AFTER EACH CUT IS APPLIED
+ljet1_pt_basic_dphi_ptl
+ljet1_pt_basic_dphi_ptl_tpt
+ljet1_pt_basic_dphi_ptl_tpt_j1pt
+ljet1_pt_basic_dphi_ptl_tpt_j1pt_mjj
+ljet1_pt_basic_dphi_ptl_tpt_j1pt_mjj_mtl
+
 ```
 
 ## 2. Define a new observable
