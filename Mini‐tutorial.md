@@ -65,7 +65,14 @@ So given our example code,
  
 this generates the following histograms:
 ```
-
+ljet0_pt                   # THE jet_0_pt OBSERVABLE AFTER ALL CUTS BUT jet_0_pt CUT IS APPLIED
+ljet0_pt_basic             # THE jet_0_pt OBSERVABLE AT THE "BASIC" SELECTION LEVEL
+ljet0_pt_basic_dphi        # THE jet_0_pt OBSERVABLE AFTER EACH CUT IS APPLIED
+ljet0_pt_basic_dphi_ptl
+ljet0_pt_basic_dphi_ptl_tpt
+ljet0_pt_basic_dphi_ptl_tpt_j1pt
+ljet0_pt_basic_dphi_ptl_tpt_j1pt_mjj
+ljet0_pt_basic_dphi_ptl_tpt_j1pt_mjj_mtl
 
 ```
 
