@@ -96,7 +96,11 @@ We are finally prepared to start modifying AnalysisFW!
 We want to define a new observable: the projection of the missing energy transverse into the closest object (tau or muon), in the transverse plane.
 
 Since we will later use the new observable as a selection cut, the best container to hold the new observable is a `HistogramContainer`.
-We add the new observable in `include/DeclareHistograms.h` as
+We add the new observable in `include/DeclareHistograms.h`:
+```
+histogramContainer metProjecClosestLepContainer{"projec_closest_lep","MET projection to the closest lepton",100,-200,200,cutNames,"metproj"};
+```
+
 
 
 
