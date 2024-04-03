@@ -82,6 +82,8 @@ ljet1_pt_basic_dphi_ptl_tpt_j1pt
 ljet1_pt_basic_dphi_ptl_tpt_j1pt_mjj
 ljet1_pt_basic_dphi_ptl_tpt_j1pt_mjj_mtl
 
+bdtScore_basic             # THE bdtScore OBSERVABLE AT THE "BASIC" SELECTION LEVEL
+bdtScore_basic_all         # THE bdtScore OBSERVABLE AFTER ALL CUTS ARE APPLIED
 ```
 
 ## 2. Define a new observable
