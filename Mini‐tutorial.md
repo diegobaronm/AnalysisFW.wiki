@@ -63,7 +63,11 @@ So given our example code,
 
 <img width="993" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/aa577222-82e5-49cb-8c4a-13f8cbb88c18">
  
+this generates the following histograms:
+```
 
+
+```
 
 ## 2. Define a new observable
 
