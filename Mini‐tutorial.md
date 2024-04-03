@@ -1,4 +1,4 @@
-This section contains a mini-tutorial that aims to familiarise the user with AnalysisFW.
+This section contains a mini-tutorial that aims to familiarise the user with AnalysisFW. It helps the user to understand how to modify the code to perform analysis.
 
 # What we will do
 In this tutorial we will:
