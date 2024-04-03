@@ -1,6 +1,6 @@
 AnalysisFW can be installed in Linux or MacOS. Instructions for each case are provided.
 
-We will split our installation in two steps:
+The installation follows two steps:
 1. Pre-requirements installation.
 2. AnalysisFW compilation.
 
