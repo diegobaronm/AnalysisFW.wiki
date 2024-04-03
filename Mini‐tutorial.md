@@ -144,10 +144,13 @@ Wait! One more thing... since we have added a new cut we need to go to `DeclareH
 
 <img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/82f24d86-ca95-40ce-89a9-4bd277a73086">
 
-Congrats! We added a new selection cut to AnalysisFW!
+Congrats! We added a new selection cut to AnalysisFW! The full list of changes can be seen [here](https://github.com/diegobaronm/AnalysisFW/compare/main...Tutorial).
 
 ## 5. Add a new variable to the output TTree
 
 To add our new variable to the output TTree we need to modify the code in the [FillTree](https://github.com/diegobaronm/AnalysisFW/blob/03fa461bfe3510b9d192c706f9ee1fe804018da2/src/Analysis.cpp#L122) function and the `OutputTree.h/OutputTree.cpp` files.
+
+Let's first add our new variable in the `FillTree` function
+
 
 # Extra: add a re-weighting function
