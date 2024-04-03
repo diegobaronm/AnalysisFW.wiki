@@ -115,6 +115,19 @@ projec_closest_lep_basic_dphi_ptl_tpt_j1pt_mjj_mtl
 
 ## 3. Define a new function/tool
 
+Now let's define the variable in the code we will use to fill the histograms in `metProjecClosestLepContainer`.
+
+We could just calculate the MET projection directly in `Analysis.cpp` and then fill the histograms. However, to keep the code clean and since this is not a trivial variable, we will define a function called `metProjectionClosestLepton` inside `Tools.cpp` and then call it from `Analysis.cpp `.
+
+Firt we define the function inside `Tools.cpp`,
+<img width="930" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/4182e1b4-db4a-482b-a41a-391f1b09d5f4">
+
+next, we add a forward declaration in `Analysis.cpp`
+<img width="1288" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/9f88ebee-8302-46ad-82f6-2049c875a700">
+
+and finally, we define a new variable inside the `Fill` function using our previously defined tool:
+<img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/354997bc-6e73-472f-b204-5ad0a234f878">
+
 ## 4. Define a new selection cut
 
 ## 5. Add a new variable to the output TTree
