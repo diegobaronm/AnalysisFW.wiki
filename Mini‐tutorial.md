@@ -103,7 +103,7 @@ Notice how we added the `"metproj"` string at the end of the container definitio
 
 The structure we expect to produce with this definition is:
 ```
-projec_closest_lep                   # THE projec_closest_lep OBSERVABLE AFTER ALL CUTS BUT jet_0_pt CUT IS APPLIED
+projec_closest_lep                   # THE projec_closest_lep OBSERVABLE AFTER ALL CUTS BUT projec_closest_lep CUT IS APPLIED
 projec_closest_lep_basic             # THE projec_closest_lep OBSERVABLE AT THE "BASIC" SELECTION LEVEL
 projec_closest_lep_basic_dphi        # THE projec_closest_lep OBSERVABLE AFTER EACH CUT IS APPLIED
 projec_closest_lep_basic_dphi_ptl
