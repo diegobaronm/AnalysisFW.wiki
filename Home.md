@@ -1,6 +1,6 @@
 # Welcome to the AnalysisFW wiki!
 
-This framework allows you to run a particle physics analysis. The input datasets must have the events stored in a ROOT TTree.
+AnalysisFW allows you to run a particle physics analysis. The input datasets must be stored in a ROOT TTree.
 
 The code can:
 * Produce histograms of physics observables.
