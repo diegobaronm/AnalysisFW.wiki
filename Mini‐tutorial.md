@@ -148,4 +148,6 @@ Congrats! We added a new selection cut to AnalysisFW!
 
 ## 5. Add a new variable to the output TTree
 
+To add our new variable to the output TTree we need to modify the code in the [FillTree](https://github.com/diegobaronm/AnalysisFW/blob/03fa461bfe3510b9d192c706f9ee1fe804018da2/src/Analysis.cpp#L122) function and the `OutputTree.h/OutputTree.cpp` files.
+
 # Extra: add a re-weighting function
