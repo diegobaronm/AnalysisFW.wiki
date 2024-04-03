@@ -53,6 +53,17 @@ Let's make a short pause to mention that "raw" histograms can be filled and save
 <img width="597" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/cb52cbb1-d16b-4c14-a50f-dadd4592ce5e">
 <img width="597" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/058ff202-e91f-44f4-8555-d2a82ead8def">
 
+Coming back to the `HistogramContainer` objects... we fill these ones in the following lines:
+<img width="1059" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/1c5f3032-166c-4c5a-b3bf-e1558018a38f">
+
+quite a lot of things are happening here. Let's explain some features of the `HistogramContainer` workflow.
+1. When defining these objects a set of parameters is used. From left to right: the base name for the histograms, the tittle for all the histograms, the number of bins, the first bin left edge, the last bin right edge, a vector of strings to create the histograms names, an optional string if the observable is one of the cuts.
+So given our example code,
+<img width="993" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/3987ba20-e59f-4a21-8ff4-59129c1e72b6">
+
+<img width="993" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/aa577222-82e5-49cb-8c4a-13f8cbb88c18">
+ 
+
 
 ## 2. Define a new observable
 
