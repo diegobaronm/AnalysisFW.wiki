@@ -8,7 +8,7 @@ In this tutorial we will:
 4. Define a new selection cut using the new observable.
 5. Add this observable to the list of stored variables when running ntuples.
 
-## 1. Understand base AnalysisFW
+## 1. A short tour of base AnalysisFW
 
 All AnalysisFW heavy lifting takes place inside `CLoop.cpp` where the `Loop` [method](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/src/CLoop.cpp#L9) is defined. Is in here where after some initial configuration steps the code loops event by event. And also where the job type is defined: just creating histograms, just create ntuples or both.
 
