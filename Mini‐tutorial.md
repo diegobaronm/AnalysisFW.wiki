@@ -24,6 +24,7 @@ After this, when the `eventWeight` is finally calculated, AnalysisFW fills the o
 
 <img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/765ed235-5224-40bb-9169-8d13c71a439f">
 
+Now is a good time to talk about the observables. These are defined in the `DeclareHistograms.h` [file](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/include/DeclareHistograms.h#L2).
 
 ## 2. Define a new observable
 
