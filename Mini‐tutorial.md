@@ -97,12 +97,21 @@ We want to define a new observable: the projection of the missing energy transve
 
 Since we will later use the new observable as a selection cut, the best container to hold the new observable is a `HistogramContainer`.
 We add the new observable in `include/DeclareHistograms.h`:
+<img width="1265" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/04ed3487-ad43-4120-992a-b42b37e0a16c">
+
+Notice how we added the `"metproj"` string at the end of the container definition. This string will be later used to identify the cut based on this observable. Also since this is a projection, we have chosen to define our histograms between -200 GeV and 200 GeV, with 100 bins. This means each bin has a 4 GeV width.
+
+The structure we expect to produce with this definition is:
 ```
-histogramContainer metProjecClosestLepContainer{"projec_closest_lep","MET projection to the closest lepton",100,-200,200,cutNames,"metproj"};
+projec_closest_lep                   # THE projec_closest_lep OBSERVABLE AFTER ALL CUTS BUT jet_0_pt CUT IS APPLIED
+projec_closest_lep_basic             # THE projec_closest_lep OBSERVABLE AT THE "BASIC" SELECTION LEVEL
+projec_closest_lep_basic_dphi        # THE projec_closest_lep OBSERVABLE AFTER EACH CUT IS APPLIED
+projec_closest_lep_basic_dphi_ptl
+projec_closest_lep_basic_dphi_ptl_tpt
+projec_closest_lep_basic_dphi_ptl_tpt_j1pt
+projec_closest_lep_basic_dphi_ptl_tpt_j1pt_mjj
+projec_closest_lep_basic_dphi_ptl_tpt_j1pt_mjj_mtl
 ```
-
-
-
 
 ## 3. Define a new function/tool
 
