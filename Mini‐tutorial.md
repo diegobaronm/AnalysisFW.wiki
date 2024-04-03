@@ -8,6 +8,8 @@ In this tutorial we will:
 4. Define a new selection cut using the new observable.
 5. Add this observable to the list of stored variables when running ntuples.
 
+## 1. Understand base AnalysisFW
+
 ## 2. Define a new observable
 
 ## 3. Define a new function/tool
