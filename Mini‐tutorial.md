@@ -93,6 +93,12 @@ bdtScore_basic_all         # THE bdtScore OBSERVABLE AFTER ALL CUTS ARE APPLIED
 We are finally prepared to start modifying AnalysisFW!
 
 ## 2. Define a new observable
+We want to define a new observable: the projection of the missing energy transverse into the closest object (tau or muon), in the transverse plane.
+
+Since we will later use the new observable as a selection cut, the best container to hold the new observable is a `HistogramContainer`.
+We add the new observable in `include/DeclareHistograms.h` as
+
+
 
 ## 3. Define a new function/tool
 
