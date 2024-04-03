@@ -41,6 +41,17 @@ The first few lines demonstrate how to calculate new variables and define some "
 Then, one of the main parts of AnalysisFW is defined: a group of cuts or selection requirements.
 <img width="712" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/2919addd-616b-4d4d-b809-12222fc59df0">
 
+The cut-flow sequence is the following:
+* L63: Defines a vector where the decisions for each cut are stored.
+* L65-71: Check each selection, one by one, and when the event passes stores changes the value from 0 to 1.
+* L75-79: Defines an additional vector, `cutsVector`, with an additional one. This is used to save events that only pass the "base" selection.
+* L80: `passedAllCuts` to know which events pass all the selections.
+* L81: `notFullCutsVector` this vector stores two numbers, the first for events that passed the "base" selection and the second for the ones that passed all the cuts.
+
+Let's make a short pause to mention that "raw" histograms can be filled and saved manually as in the following snippets of code.
+
+<img width="597" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/cb52cbb1-d16b-4c14-a50f-dadd4592ce5e">
+<img width="597" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/058ff202-e91f-44f4-8555-d2a82ead8def">
 
 
 ## 2. Define a new observable
