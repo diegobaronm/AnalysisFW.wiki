@@ -23,10 +23,12 @@ conda install cmake
 conda install boost
 ```
 
-This installs all the packages under the name <my-environment> that you picked in the first step. Every time you want to work with AnalysisFW you have to first load this environment by doing:
+This installs all the packages under the environment name <my-environment> that you picked in the first step. Every time you want to work with AnalysisFW you have to first load this environment by doing:
 ```
 conda activate <my-environment>
 ```
+
+**NOTE:** You can think of conda environments as capsules containing the appropriate software to run a project. This software environment is isolated from the system main packages and only gets activated when you call `conda activate`.
 
 ### MacOS
 We recommend the [homebrew ](https://brew.sh) package manager to install the required packages. To install home-brew please follow the one-liner instruction in their webpage.
