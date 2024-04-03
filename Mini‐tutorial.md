@@ -86,6 +86,10 @@ bdtScore_basic             # THE bdtScore OBSERVABLE AT THE "BASIC" SELECTION LE
 bdtScore_basic_all         # THE bdtScore OBSERVABLE AFTER ALL CUTS ARE APPLIED
 ```
 
+2. At this point it should be clear that the number of cuts, including the base selection, should match the size of the `cutNames` vector.
+3. If the observable is a cut, when we define the HistogramContainer object we should include a string included in `cutNames` as the final parameter.
+4. When filling a `HistogramContainer` we should pass a `cuts` vector consistent with the definition of the HistogramContainer object.
+
 ## 2. Define a new observable
 
 ## 3. Define a new function/tool
