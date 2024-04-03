@@ -33,7 +33,7 @@ In AnalysisFW one can define two types of observables:
 * `HistogramContainer` objects which are collections of 1D histograms. These containers are ideal to automatically save an observable over a cut-flow analysis. Several of them are defined in the example code.
 <img width="984" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/c6f79ac7-3e0a-4c2b-b409-45a46817898c">
 
-
+We will give more details about how to use the `HistogramContainer` later. Let's now come back to line 83 in [CLoop.cpp](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/src/CLoop.cpp#L83) where AnalysisFW fills the observables. `Fill` is the function where the analysis is defined. We can locate the definition in [Analysis.cpp](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/src/Analysis.cpp#L10).
 
 ## 2. Define a new observable
 
