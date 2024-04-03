@@ -30,7 +30,10 @@ In AnalysisFW one can define two types of observables:
 * ROOT 1D/2D histograms and in general any ROOT container. In the example code we defined two TH1F histograms.
 <img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/26f9c06d-5fa7-43be-a577-d0828eab9d6b">
 
-* `HistogramContainer` objects which are collections of histograms.
+* `HistogramContainer` objects which are collections of 1D histograms. These containers are ideal to automatically save an observable over a cut-flow analysis. Several of them are defined in the example code.
+<img width="984" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/c6f79ac7-3e0a-4c2b-b409-45a46817898c">
+
+
 
 ## 2. Define a new observable
 
