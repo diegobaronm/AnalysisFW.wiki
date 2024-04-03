@@ -24,7 +24,7 @@ Now the directories that contain files that are user configurable:
 **VERY IMPORTANT!!!** The only reason to modify other files not mentioned here is because you change your input files structure. 
 
 We will list the files that are user-configurable and what functionalities are included in these files:
-* `CLopp.cpp` Is where the weight of the events can be modified by applying experimental scale factors of re-weightings. 
+* `CLopp.cpp` Is where the weight of the events can be modified by applying experimental scale factors or re-weightings. 
 * `Analysis.cpp` Contains the functions that define the selection cuts, fill the histograms, and fill the output TTrees with events.
 * `OutputTree.h` and `OutputTree.cpp` This is where the TTrees appended to the output files are defined.
 * `Tools.cpp` This file contains functions that serve as tools in other parts of the framework and avoid code repetition.
