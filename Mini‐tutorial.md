@@ -26,6 +26,12 @@ After this, when the `eventWeight` is finally calculated, AnalysisFW fills the o
 
 Now is a good time to talk about the observables. These are defined in the `DeclareHistograms.h` [file](https://github.com/diegobaronm/AnalysisFW/blob/1f3eca82c598689a0594fc04f38bfd205c4cf5e4/include/DeclareHistograms.h#L2).
 
+In AnalysisFW one can define two types of observables:
+* ROOT 1D/2D histograms and in general any ROOT container. In the example code we defined two TH1F histograms.
+<img width="724" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/26f9c06d-5fa7-43be-a577-d0828eab9d6b">
+
+* `HistogramContainer` objects which are collections of histograms.
+
 ## 2. Define a new observable
 
 ## 3. Define a new function/tool
