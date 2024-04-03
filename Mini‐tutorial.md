@@ -144,7 +144,8 @@ Wait! One more thing... since we have added a new cut we need to go to `DeclareH
 
 <img width="857" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/82f24d86-ca95-40ce-89a9-4bd277a73086">
 
-Congrats! We added a new selection cut to AnalysisFW! The full list of changes can be seen [here](https://github.com/diegobaronm/AnalysisFW/compare/main...Tutorial).
+Congrats! We added a new selection cut to AnalysisFW! 
+The full list of changes can be seen [here](https://github.com/diegobaronm/AnalysisFW/compare/main...Tutorial).
 
 ## 5. Add a new variable to the output TTree
 
@@ -152,5 +153,21 @@ To add our new variable to the output TTree we need to modify the code in the [F
 
 Let's first add our new variable in the `FillTree` function
 
+<img width="915" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/48b41031-6823-49b9-b4f2-613afaa80381">
+
+next, we need to add a member variable that will hold the value of `metProjecClosestLep`. We do this inside `OutputTree.h`
+<img width="915" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/1023e046-b9fd-41ce-9796-950e426c6e0c">
+
+After this step, we go to `OutputTree.cpp` and add a new branch called `metProjection` to the TTree. We also associate this branch with the value of the member variable `m_metProjection`.
+
+<img width="915" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/1045bfd8-b7d3-468f-b0e3-209c8e289bc9">
+
+Finally, we connect the variable defined inside `Analysis.cpp` and the TTree variables:
+<img width="915" alt="image" src="https://github.com/diegobaronm/AnalysisFW/assets/18429052/f6263960-d67e-4ec3-bdef-e6dbe446e93c">
+
+
+That's it! We added a new variable to the output TTrees.
+
+If you want to have a look at all the changes, they can be found [here](https://github.com/diegobaronm/AnalysisFW/commit/54e150a5796136f82cbacf03fca477a4b4a92a94).
 
 # Extra: add a re-weighting function
